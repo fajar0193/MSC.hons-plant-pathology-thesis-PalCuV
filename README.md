@@ -28,7 +28,7 @@ Papaya Leaf Curl Virus (PaLCuV) is a begomovirus (family *Geminiviridae*) that c
 - Multiple sequence alignment — ClustalW via BioEdit
 - Phylogenetic tree construction — MEGA X (Neighbor-Joining and Maximum Likelihood methods, bootstrap 1000)
 - Recombination detection — RDP4
-- Open Reading Frame (ORF) identification — NCBI ORF Finder
+
 
 ## Tools Used
 
@@ -38,8 +38,6 @@ Papaya Leaf Curl Virus (PaLCuV) is a begomovirus (family *Geminiviridae*) that c
 | MEGA X | Phylogenetic analysis (NJ & ML trees) |
 | RDP4 | Recombination detection |
 | BLAST/NCBI | Homology search and identity assessment |
-| NCBI ORF Finder | Open Reading Frame identification |
-| Python | Sequence data handling and automation scripts |
 
 ## Repository Structure
 
