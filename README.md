@@ -50,4 +50,6 @@ Papaya Leaf Curl Virus (PaLCuV) is a begomovirus (family *Geminiviridae*) that c
 
 ## Status
 
-MSc (Hons) thesis research in progress — University of Agriculture, Faisalabad. Sequencing and initial BLASTn screening of field isolates is complete; comparative phylogenetic and recombination analysis is ongoing.
+## Status
+
+MPhil thesis completed — University of Agriculture, Faisalabad. Currently finalizing a first-author research paper manuscript on the molecular and phylogenetic characterization of begomoviruses (*Papaya leaf curl virus* and *Tomato leaf curl virus*) infecting *Carica papaya* in Punjab, Pakistan (`QB243307`–`QB243319`).
